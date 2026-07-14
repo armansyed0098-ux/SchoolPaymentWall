@@ -45,7 +45,6 @@ function PaymentsPage() {
   async function loadDues(studentId) {
     setDuesLoading(true);
     setError('');
-    setLastReceipt(null);
     const { data, error: fetchError } = await supabase
       .from('student_dues')
       .select('*')
@@ -60,6 +59,7 @@ function PaymentsPage() {
   function selectStudent(id) {
     setSelectedStudentId(id);
     setActiveDue(null);
+    setLastReceipt(null);
     if (id) loadDues(id);
     else setDues([]);
   }

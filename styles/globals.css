@@ -459,4 +459,5 @@ tbody tr:hover {
   color: #6b7280;
   max-width: 220px;
   text-align: right;
+  white-space: normal;
 }
