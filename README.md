@@ -7,6 +7,8 @@ students, fee structure, record counter payments, view collections) and a
 Built with Next.js (Pages Router), Supabase (Postgres + magic-link auth), and
 plain CSS. Hosted on Vercel.
 
+Screenshots (rendered locally with sample data): see [`docs/screenshots`](docs/screenshots).
+
 ## How it works
 
 - Login is passwordless: enter your email, get a magic link, click it.
